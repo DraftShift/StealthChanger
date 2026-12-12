@@ -46,6 +46,14 @@ On Discord: xbst_
 - [MOAR_CAN](https://store.isiks.tech/products/moar_can)
 - [XT30+2 CAN Cable](https://store.isiks.tech/products/xt302-2-can-cable-3-meters)
 
+## [Bee Speed Machine](https://beespeedmachine.com)
+On Discord: bspeed007
+
+**Only tested by one core memeber, please contact directly for issues as not officially tested**
+
+- [CNC Backplate Anthead](https://beespeedmachine.com/shop/stealthchanger-anthead-backplate)
+- [CNC Backplate DragonBurner](https://beespeedmachine.com/shop/stealthchanger-dragonburner-backplate)
+
 # International Vendors
 
 ## [Fystec](https://www.aliexpress.com/store/3480083)
