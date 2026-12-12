@@ -1,7 +1,7 @@
 Currently we are working with Manufacturers and Vendors on official kits and CNC parts.  Once available and officially tested they will be listed here in alphabetical order.
 
 
-# World Wide Vendors ![World Wide](https://icons.iconarchive.com/icons/aha-soft/free-global-security/24/Global-Network-icon.png)
+# World Wide Vendors ![World Wide](https://flagcdn.com/32x24/un.png)
 
 ## [LDO Motion](https://ldomotion.com/)
 
